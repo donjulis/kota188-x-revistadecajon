@@ -1,0 +1,1 @@
+# kota188-x-revistadecajon
